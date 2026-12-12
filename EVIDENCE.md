@@ -16,10 +16,10 @@ submit the final CI run as a separate PDF or screenshot.
 
 ## 1. Starting point and Git review
 
-- Starting commit: c7ad1e24798ac5848c3ea5a22720e7c41156a863
-- Reused lab files, tests and examples: [identify and acknowledge]
-- Feature branch and PR: [name, URL and saved PR file in evidence/]
-- Self-review: [what you checked in the diff and the outcome]
+- Starting commit: c7ad1e24798ac5848c3ea5a22720e7c41156a863 (commit after testing failed test: f6e5104cc9651ddd59ee408b14ceeb3ace44c0e8)
+- Reused lab files, tests and examples: [identify and acknowledge] i re-used the working directory from the labs and my calculator.py file which contains 5 functions, 4 for each mathematical operation ( + - * / ) and 1 function for circle area. Im also using the provided pytest to test my functions and output a pass or fail
+- Feature branch and PR: [name, URL and saved PR file in evidence/] name : run CI on coursework branch, URL: https://github.com/HubertD1/Calculator/pull/4, screenshot in evidence/beforeCommitEvidence folder called "PR1".
+- Self-review: [what you checked in the diff and the outcome] I set up my working directory to include batch_calculator and the processcalculation() function. i have tested whether a fail test on the function works and i recieve a NotImplementedError. after ensuring that the test works, I completed the Processcalculation() function and the same tests pass. i committed my changes and pushed them to github
 
 ## 2. Test failure, diagnosis and fix
 
