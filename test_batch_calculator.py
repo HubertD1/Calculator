@@ -45,3 +45,8 @@ def test_unknown_operators():
 	assert process_calculation("adds", "1000", "-1000") == ("ERROR", "", "UNKNOWN_OPERATION")
 	assert process_calculation("sub", "6.2", "2.4") == ("ERROR", "", "UNKNOWN_OPERATION")
 
+def test_whitespace():
+	assert process_calculation("divide ", "12", "4") == ("OK", 3, "")
+	assert process_calculation(" multiply    ", "4", "3") == ("OK", 12, "")
+	assert process_calculation("        subtract", "12", "7") == ("OK", 5, "")
+	assert process_calculation("add            ", "4", "6") == ("OK", 10, "")

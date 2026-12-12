@@ -30,7 +30,7 @@ missing feature is acceptable; retain the test in the final suite.
 - Expected result and actual failure: [your explanation]
 - Before/fix commits: [hashes]
 - Failing/passing local runs: [commands, outcomes and saved log paths]
-- Failing/passing CI runs: [URLs, matching commit hashes and saved files in evidence/]
+- Failing/passing CI runs: [URLs, matching commit hashes and saved files in evidence/] the commit which adds more batch calculator tests (hash: 3ba8a3a55c8a080d25147398866206980d5b9839) passes all CI tests.
 - CI diagnosis: [event, runner, job, failed step and useful log message]
 - Cause and implementation fix: [explain what changed and why]
 
