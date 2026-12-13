@@ -31,8 +31,8 @@ missing feature is acceptable; retain the test in the final suite.
 - Before/fix commits: [hashes] before commit: 2aa72bc9289812365e222000b60e590ca75ccfd1, fix commit: 6f2bfe644fb7d58a2d37f063116f84d8b80ce4ae 
 - Failing/passing local runs: [commands, outcomes and saved log paths] the outcomes are stored in evidence/local-before.txt and local-after.txt . both of their outputs are from when i ran the command python3 -m pytest -v.
 - Failing/passing CI runs: [URLs, matching commit hashes and saved files in evidence/] the commit which adds more batch calculator tests (hash: 3ba8a3a55c8a080d25147398866206980d5b9839) passes all CI tests. I forgot to add whitespace test so i added them in the next commit. CI tests passed (hash: 04be4ef1ecdf287dc4da8b0c93d6359c4d8be257). evidence/beforeCommitEvidence/PR1.png contains an image on the right for the failes CI run.
-- CI diagnosis: [event, runner, job, failed step and useful log message]
-- Cause and implementation fix: [explain what changed and why]
+- CI diagnosis: [event, runner, job, failed step and useful log message] trigger: on push, runner: in .github/workflows/ci.yml runs on ubuntu-latest, job: tests, failed step: Run the tests, useful log: NotImplementedError: Complete process_calculation for the coursework.
+- Cause and implementation fix: [explain what changed and why] CI setup ran as expected, and pytest ran the test. however process_calculation raided the NotImplementedError. i fixed this by calling the correct calculator function based on the inputs and also narrowing down the valid input range, by trimming whitespace, limiting numbers to 3 decimal places, and adding a -1000 to 1000 range. when i ran the same pytest after implementing the process_calculation, the tests passed.
 
 ## 3. Repeatable checks and local hook
 
