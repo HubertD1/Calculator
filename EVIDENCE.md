@@ -26,11 +26,11 @@ submit the final CI run as a separate PDF or screenshot.
 Plan this before fixing the chosen missing requirement or defect. An initially
 missing feature is acceptable; retain the test in the final suite.
 
-- Requirement and retained test: [R number, test file/function]
-- Expected result and actual failure: [your explanation]
-- Before/fix commits: [hashes]
-- Failing/passing local runs: [commands, outcomes and saved log paths]
-- Failing/passing CI runs: [URLs, matching commit hashes and saved files in evidence/] the commit which adds more batch calculator tests (hash: 3ba8a3a55c8a080d25147398866206980d5b9839) passes all CI tests.
+- Requirement and retained test: [R number, test file/function] R1, test_batch_calculator.py function test_add()
+- Expected result and actual failure: [your explanation] the expected result is ("OK", 10, "") for adding 4 and 6. before implementation it didnt give this result and gave the error NotImplementedError, causng 1 error and 6 passes (from the tests i previously had in my calculator). after implementation. the expected result was achieved and all tests passed.
+- Before/fix commits: [hashes] before commit: 2aa72bc9289812365e222000b60e590ca75ccfd1, fix commit: 6f2bfe644fb7d58a2d37f063116f84d8b80ce4ae 
+- Failing/passing local runs: [commands, outcomes and saved log paths] the outcomes are stored in evidence/local-before.txt and local-after.txt . both of their outputs are from when i ran the command python3 -m pytest -v.
+- Failing/passing CI runs: [URLs, matching commit hashes and saved files in evidence/] the commit which adds more batch calculator tests (hash: 3ba8a3a55c8a080d25147398866206980d5b9839) passes all CI tests. I forgot to add whitespace test so i added them in the next commit. CI tests passed (hash: 04be4ef1ecdf287dc4da8b0c93d6359c4d8be257). evidence/beforeCommitEvidence/PR1.png contains an image on the right for the failes CI run.
 - CI diagnosis: [event, runner, job, failed step and useful log message]
 - Cause and implementation fix: [explain what changed and why]
 
