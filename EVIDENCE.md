@@ -36,11 +36,23 @@ missing feature is acceptable; retain the test in the final suite.
 
 ## 3. Repeatable checks and local hook
 
-- Common check script: [path and invocation used locally and in CI]
-- Prerequisites and hook installation: [commands or README reference]
-- Blocked commit attempt: [short transcript, base commit and working-tree state]
-- Permitted commit after the fix: [short transcript and resulting hash]
-- Hook limitations and independent CI checks: [your explanation]
+- Common check script: [path and invocation used locally and in CI] check script is in scripts/check.sh. i run check.sh locally by using the command ./scripts/check.sh. and CI runs it in github as i modified the ci.yml to run check.sh. 
+- Prerequisites and hook installation: [commands or README reference] check.sh needs the packages in requirements-dev.txt as well as python 3.11. i installed a local hook using chmod +x hooks/precommit.
+- Blocked commit attempt: [short transcript, base commit and working-tree state] i changed test_add to fail a test and tried committing it to see if it would get blocked as the check wouldnt pass. the new commit didnt go through as the message i put with the commit, "verify hook blocks failing test", didnt end up showing in github. the base commit was "fd97591274a4ae5c977946e7b3ae45e2d3840886". and the working-tree state was:
+"On branch coursework
+Your branch is up-to-date with 'origin/coursework'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	new file:   evidence/RunChecksPass.png
+	new file:   hooks/pre-commit
+	modified:   test_batch_calculator.py
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	savedhashes.txt"
+- Permitted commit after the fix: [short transcript and resulting hash] 
+- Hook limitations and independent CI checks: [your explanation] the hook is only local to this project on my computer, a fresh clone will need to install the hook again. the hook can also be disabled, so it doesnt offer full protection.
 
 The hook may use the same failure case as section 2 or another case. A blocked
 commit attempt has no new commit hash; identify its base commit and changes.
