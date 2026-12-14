@@ -51,7 +51,8 @@ Changes to be committed:
 Untracked files:
   (use "git add <file>..." to include in what will be committed)
 	savedhashes.txt"
-- Permitted commit after the fix: [short transcript and resulting hash] 
+- Permitted commit after the fix: [short transcript and resulting hash] after fixing the error in test_add, i tried committing again with a different message. the commit successfully went through with all tests passed. the resulting hash is "5eb4ec2c993f1e7e4ab7b2b20309be05d24268a1". the result of the command "git commit -m "Add pre-commit hook for check.sh"" was "[coursework 5eb4ec2] Add pre-commit hook for check.sh
+ 3 files changed, 20 insertions(+), 5 deletions(-)"
 - Hook limitations and independent CI checks: [your explanation] the hook is only local to this project on my computer, a fresh clone will need to install the hook again. the hook can also be disabled, so it doesnt offer full protection.
 
 The hook may use the same failure case as section 2 or another case. A blocked
