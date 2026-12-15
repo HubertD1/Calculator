@@ -60,11 +60,11 @@ commit attempt has no new commit hash; identify its base commit and changes.
 
 ## 4. Native and container batch runs
 
-- Native normal/mixed runs: [commands and saved output/diagnostic paths]
-- Container build/run commands and image tag: [README reference or commands]
-- Input/output transfer: [how files enter and leave the container]
-- Mixed-run interpretation: [summary, one error and later successful records]
-- Python version and Docker environment: [what you used]
+- Native normal/mixed runs: [commands and saved output/diagnostic paths] commands i used to run natively: "python3 batch_runner.py data/normal.csv evidence/results.csv" for normal and then i ran the command "python3 batch_runner.py data/mixed.csv evidence/mixed-results.csv" for mixed. the output paths for normal/mixed runs was the evidence folder in the repository with files names "results.csv" and "mixed-results.csv" for normal and mixed respectively.
+- Container build/run commands and image tag: [README reference or commands]i wrote the projects dockerfile and .dockerignore. I also built the docker with "docker build -t calculator:coursework .". build and run commands are in README.md under ##Docker usage heading. Image tag: calculator:coursework. 
+- Input/output transfer: [how files enter and leave the container] the container read the CSVs from the data folder in the repository and wrote the results CSVs into the evidence folder in the respository.
+- Mixed-run interpretation: [summary, one error and later successful records] in the mixed run there were 8 calculations in total, 4 completed successfully and 4 gave errors. for example row 2 gave the error "DIVISION_BY_ZERO" and row 3 continued to be processed and calculated correctly.
+- Python version and Docker environment: [what you used] docker "Emulate Docker CLI using podman. Create /etc/containers/nodocker to quiet msg. podman version 4.9.3". Python "Python 3.12.3"
 
 ## 5. Container checks in CI during development
 
