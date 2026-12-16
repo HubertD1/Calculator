@@ -1,0 +1,8 @@
+.git/
+.venv/
+venv/
+evidence/
+.pytest_cache/
+*.pyc
+results.csv
+mixed-results.csv
