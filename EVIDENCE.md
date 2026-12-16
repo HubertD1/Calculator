@@ -68,10 +68,10 @@ commit attempt has no new commit hash; identify its base commit and changes.
 
 ## 5. Container checks in CI during development
 
-- Checked-out source commit and CI run: [hash, URL and saved file in evidence/]
-- Test gate, image build and smoke-test outcomes: [steps and results]
-- Smoke fixture and expected-output check: [paths and what is asserted]
-- Failure handling: [why failed tests stop the build and wrong output fails CI]
+- Checked-out source commit and CI run: [hash, URL and saved file in evidence/]hash: 12ae40f4e1ed8990b484c9b2dbec0ebb99c89365, URL: https://github.com/HubertD1/Calculator/actions/runs/49646458206, 
+- Test gate, image build and smoke-test outcomes: [steps and results] ./scripts/check.sh passed, however the workflow didnt build and image or run a smoke test as I haven't implemented it
+- Smoke fixture and expected-output check: [paths and what is asserted] Not implemented
+- Failure handling: [why failed tests stop the build and wrong output fails CI] Not implemented
 
 ## 6. Reproduction notes
 
