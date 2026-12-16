@@ -75,9 +75,16 @@ commit attempt has no new commit hash; identify its base commit and changes.
 
 ## 6. Reproduction notes
 
-- Checkout tested during development: [commit]
-- Documented setup and commands tried: [README reference]
-- Outcome and any limitations: [your results]
+- Checkout tested during development: [commit] hash: 957ca7cd821f83690ede4306274763e510d7b105, cloned into a folder called "calculator-repro"
+- Documented setup and commands tried: [README reference] I followed the README.md. and did these steps in order:
+1. created a clone of the repository and activated the enviroment with the command provided under "setup and requirements" and got no error.
+2. ran the check script command under the "how to test the project" section, and the check ran successfully and passes.
+3. ran the two native batches with the commands from the "batch calculator description" section, they ran successfully.
+4. then installed the pre-commit hook using the commands under the "Install the local pre-commit hook" section.
+5. built the image and run both container commands under the "Docker usage" section. both commands ran and worked as expected.
+6. compared the native and container CSVs using diff -u command and the two filepaths to the files.
+
+- Outcome and any limitations: [your results] all commands worked in the README.md . The container CSVs and the native CSVs were matching meaning both methods of calculation worked. pytest was already installed after cloning the repository. a limitation of this project is that I didn't implement the smoke test so that was unavailable.
 
 The final fresh checkout must test the declared release commit. Record its
 outcome in `SUBMISSION.txt` after the documentation is committed, CI passes

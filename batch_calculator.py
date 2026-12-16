@@ -44,7 +44,7 @@ def process_calculation(operation, a_text, b_text):
     if not math.isfinite(a) or not math.isfinite(b):
         return "ERROR", "", "INVALID_NUMBER"
     
-
+    #perform calculation
     if TrimmedOperation == "add":
         return "OK", add(a, b), ""
 

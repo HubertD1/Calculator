@@ -14,8 +14,8 @@ a row inside a CSV which causes an error shouldnt cause further rows in the file
 
 ## Setup and requirements
 this project was made with python, local 3.12.3, CI 3.11, container 3.11 and pytest for testing. Docker is required to run the container.
-install pytest for a fresh setup using "python3 -m pip install -r requirements-dev.txt"
 in the repository root, activate the lab enviroment using the command "source /opt/python-venv/sccm-4910/bin/activate"
+check if pytest is available by running "python3 -m pytest"
 run the tests with the check script using the command "./scripts/check.sh"
 the script exit status should be 0 if all the test pass, it should be nonzero if the tests dont all pass.
 
